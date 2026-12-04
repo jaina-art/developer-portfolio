@@ -16,7 +16,7 @@
 
 ## LeetCode
 
-- Profile URL : https://leetcode.com/u/jaina-art
+- Profile URL : https://leetcode.com/u/Jaina_M
 
 - Easy attempted : 2 (Two Sum, Palindrome Number)
 
@@ -26,7 +26,7 @@
 
 ## freeCodeCamp
 
-- Profile URL : https://www.freecodecamp.org/jaina-art
+- Profile URL : https://www.freecodecamp.org/jainamehndiratta
 
 - Current track : Responsive Web Design
 
@@ -53,3 +53,4 @@ Month 1 : Complete 10 HackerRank problems, attempt Python Basic test
 Month 2 : Solve 10 LeetCode Easy problems, complete HTML LAB on freeCodeCamp
 
 Month 3 : Earn HackerRank Python Basic certificate, reach 25 LeetCode Easy problems
+
